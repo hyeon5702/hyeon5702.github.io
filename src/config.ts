@@ -1,11 +1,11 @@
 export const siteConfig = {
-  name: "Hyeon",
-  title: "Senior Software Engineer",
-  description: "Portfolio website of Hyeon",
+  name: "이현우",
+  title: "컴퓨터융합학부 재학생",
+  description: "이현우의 포트폴리오",
   accentColor: "#1d4ed8",
   social: {
-    email: "your-email@example.com",
-    linkedin: "https://linkedin.com/in/yourprofile",
+    email: "hwlee1060@gmail.com",
+    linkedin: "https://www.linkedin.com/in/hyeonwoo-lee03/",
     github: "https://github.com/hyeon5702",
   },
   aboutMe:
