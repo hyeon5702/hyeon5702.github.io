@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: "Hyeon",
   title: "Senior Software Engineer",
-  description: "Portfolio website of Ryan Fitzgerald",
+  description: "Portfolio website of Hyeon",
   accentColor: "#1d4ed8",
   social: {
     email: "your-email@example.com",
