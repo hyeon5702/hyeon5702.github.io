@@ -19,7 +19,9 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
           {siteConfig.title}
         </p>
         <div class="flex gap-x-6">
-          <a
+          {
+            siteConfig.social?.email && (
+<a
             href={`mailto:${siteConfig.social.email}`}
             aria-label="Email"
             class="text-gray-600 transition-colors duration-300 hover:text-[var(--accent-color)]"
@@ -44,7 +46,11 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               <path d="M3 7l9 6l9 -6"></path>
             </svg>
           </a>
-          <a
+            )
+          }
+          {
+            siteConfig.social?.linkedin && (
+<a
             href={siteConfig.social.linkedin}
             target="_blank"
             rel="noopener noreferrer"
@@ -70,7 +76,11 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               ></path></svg
             >
           </a>
-          <a
+            )
+          }
+          {
+            siteConfig.social?.twitter && (
+<a
             href={siteConfig.social.twitter}
             target="_blank"
             rel="noopener noreferrer"
@@ -94,7 +104,11 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
                 d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg
             >
           </a>
-          <a
+            )
+          }
+          {
+            siteConfig.social?.github && (
+<a
             href={siteConfig.social.github}
             target="_blank"
             rel="noopener noreferrer"
@@ -118,6 +132,8 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               ></path></svg
             >
           </a>
+            )
+          }
         </div>
       </div>
 
