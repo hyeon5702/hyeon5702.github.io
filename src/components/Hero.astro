@@ -148,6 +148,13 @@ import { siteConfig } from "../config";
       >
         {siteConfig.title}
       </p>
+      {
+        siteConfig.tagline && (
+          <p class="mt-2 sm:mt-3 text-pretty break-keep text-lg sm:text-xl md:text-2xl font-semibold text-gray-700 animate-fade-in animation-delay-400">
+            {siteConfig.tagline}
+          </p>
+        )
+      }
     </div>
   </div>
   <div

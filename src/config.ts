@@ -1,6 +1,7 @@
 export const siteConfig = {
   name: "이현우",
   title: "컴퓨터융합학부 재학생",
+  tagline: "악성코드 분석 · 리버스 엔지니어링을 공부하는 보안 전공생",
   description: "이현우의 포트폴리오",
   accentColor: "#1d4ed8",
   social: {
@@ -15,14 +16,14 @@ export const siteConfig = {
     {
       name: "LinkGuard",
       description:
-        "공공기관 폐기 도메인 재등록으로 옛 게시물 링크가 도박·피싱 사이트로 연결되는 것을 탐지·차단하는 시스템 (2026 개발보안 경진대회 우수상)",
+        "공공기관 폐기 도메인 재등록으로 옛 게시물 링크가 도박·피싱 사이트로 연결되는 것을 탐지·차단하는 시스템 (2026 개발보안 경진대회 우수상). CI 파이프라인·Semgrep 규칙 작성과 49개 항목 보안 점검을 담당했습니다.",
       link: "https://youtu.be/--tPCDbNEpE",
       skills: ["Python", "FastAPI", "PostgreSQL", "Docker Compose", "GitHub Actions", "Semgrep", "Bandit"],
     },
     {
       name: "KoraReguard: Defending Korean Text-to-Image Safety Filters",
       description:
-        "한국어 T2I 안전 필터가 희귀 표현을 놓치는 원인을 분석한 ICCE-Asia 논문의 공동 저자로, 방어 파트를 맡았습니다. 의미 정규화로 희귀 표현 구간의 차단 실패를 27.8~32.0%p 줄였습니다. 청크 분할은 통과 기준을 미리 등록해 검증했고, 실패 원인이 신호 부족이 아니라 집계 방식에 있음을 밝혔습니다.",
+        "한국어 T2I 안전 필터가 희귀 표현을 놓치는 원인을 분석한 ICCE-Asia 논문의 공동 저자로, 방어 파트를 맡았습니다. 의미 정규화로 희귀 표현 구간의 차단 실패를 27.8~32.0%p 줄였습니다.",
       link: "/poster_icce_Asia.pdf",
       skills: ["Python", "PyTorch", "Hugging Face Transformers"],
     },
