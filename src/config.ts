@@ -78,7 +78,7 @@ export const siteConfig = {
     {
       category: "Awards",
       items: [
-        "2026 CO-SHOW 개발보안 경진대회 우수상 (한국정보보호학회 회장상)",
+        "2026년 제13회 소프트웨어(SW) 개발보안 경진대회 우수상 (한국정보보호학회 회장상)",
         "2026 ARGOS 지역사회 문제해결 해커톤 (SOGRA) 장려상",
       ],
     },
