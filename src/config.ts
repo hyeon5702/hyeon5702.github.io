@@ -9,15 +9,15 @@ export const siteConfig = {
     github: "https://github.com/hyeon5702",
   },
   aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+    "충남대 컴퓨터융합학부 전공이며 아주대 사이버보안을 부전공하는 3학년입니다. 공격을 막는 서비스를 만들다 그 너머의 악성 코드가 궁금해져, 지금은 PLAS 연구실에서 리버스 엔지니어링을 공부하고 있습니다.",
+  skills: ["Python, Java, C, Docker"],
   projects: [
     {
-      name: "AI Dev Roundup Newsletter",
+      name: "LinkGuard",
       description:
-        "One concise email. Five minutes. Every Tuesday. Essential AI news & trends, production-ready libraries, powerful AI tools, and real-world code examples",
-      link: "https://aidevroundup.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "공공기관이 폐기한 도메인이 다시 팔려 옛 링크가 도박·피싱 사이트로 넘어가는 것을 탐지하고 차단하는 시스템",
+      link: "https://youtu.be/--tPCDbNEpE",
+      skills: ["Python, FastAPI, PostgreSQL, Docker Compose, GitHub Actions, Semgrep, Bandit"],
     },
     {
       name: "Chrome Extension Mastery: Build Full-Stack Extensions with React & Node.js",
