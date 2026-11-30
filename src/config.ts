@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: "이현우",
   title: "컴퓨터융합학부 재학생",
-  description: "이현우의 포트폴리오",
+  description: "충남대 컴퓨터융합학부 · 사이버보안 부전공 이현우의 포트폴리오. 보안 프로젝트, 논문, 수상 경력",
   accentColor: "#1d4ed8",
   social: {
     email: "hwlee1060@gmail.com",
