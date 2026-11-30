@@ -15,7 +15,7 @@ export const siteConfig = {
     {
       name: "LinkGuard",
       description:
-        "공공기관 폐기 도메인 재등록으로 옛 게시물 링크가 도박·피싱 사이트로 연결되는 것을 탐지·차단하는 시스템 (2026 개발보안 경진대회 우수상). CI 파이프라인·Semgrep 규칙 작성과 49개 항목 보안 점검을 담당했습니다.",
+        "공공기관 폐기 도메인 재등록으로 옛 게시물 링크가 도박·피싱 사이트로 연결되는 것을 탐지·차단하는 시스템 (제13회 SW 개발보안 경진대회 우수상). CI 파이프라인·Semgrep 규칙 작성과 49개 항목 보안 점검을 담당했습니다.",
       link: "https://youtu.be/--tPCDbNEpE",
       linkLabel: "시연 영상",
       repo: "https://github.com/Ktae426/retired-link-monitor",
