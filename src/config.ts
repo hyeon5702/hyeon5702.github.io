@@ -61,7 +61,7 @@ export const siteConfig = {
       school: "충남대학교",
       degree: "컴퓨터융합학부 (사이버보안 부전공)",
       dateRange: "2022.03 - 2028.02 (졸업 예정)",
-      achievements: ["GPA 3.88 / 4.5"],
+      achievements: ["GPA 3.88 / 4.5 (Major 4.09 / 4.5)"],
     },
   ],
   honors: [
