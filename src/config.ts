@@ -17,6 +17,8 @@ export const siteConfig = {
       description:
         "공공기관 폐기 도메인 재등록으로 옛 게시물 링크가 도박·피싱 사이트로 연결되는 것을 탐지·차단하는 시스템 (2026 개발보안 경진대회 우수상). CI 파이프라인·Semgrep 규칙 작성과 49개 항목 보안 점검을 담당했습니다.",
       link: "https://youtu.be/--tPCDbNEpE",
+      linkLabel: "시연 영상",
+      repo: "https://github.com/Ktae426/retired-link-monitor",
       skills: ["Python", "FastAPI", "PostgreSQL", "Docker Compose", "GitHub Actions", "Semgrep", "Bandit"],
     },
     {
@@ -24,6 +26,8 @@ export const siteConfig = {
       description:
         "한국어 T2I 안전 필터가 희귀 표현을 놓치는 원인을 분석한 ICCE-Asia 논문의 공동 저자로, 방어 파트를 맡았습니다. 의미 정규화로 희귀 표현 구간의 차단 실패를 27.8~32.0%p 줄였습니다.",
       link: "/poster_icce_Asia.pdf",
+      linkLabel: "포스터",
+      repo: "https://github.com/rlaxodnr123/korareguard-t2i",
       skills: ["Python", "PyTorch", "Hugging Face Transformers"],
     },
   ],
