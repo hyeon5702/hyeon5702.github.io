@@ -23,6 +23,7 @@ export const siteConfig = {
       name: "KoraReguard: Defending Korean Text-to-Image Safety Filters",
       description:
         "한국어 T2I 안전 필터가 희귀 표현을 놓치는 원인을 분석한 ICCE-Asia 논문의 공동 저자로, 방어 파트를 맡았습니다. 의미 정규화로 희귀 표현 구간의 차단 실패를 27.8~32.0%p 줄였습니다. 청크 분할은 통과 기준을 미리 등록해 검증했고, 실패 원인이 신호 부족이 아니라 집계 방식에 있음을 밝혔습니다.",
+      link: "/poster_icce_Asia.pdf",
       skills: ["Python", "PyTorch", "Hugging Face Transformers"],
     },
   ],
