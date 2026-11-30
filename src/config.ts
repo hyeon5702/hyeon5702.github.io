@@ -40,7 +40,7 @@ export const siteConfig = {
     {
       company: "University of Illinois Urbana-Champaign (충남대 글로벌인재프로그램)",
       title: "해외 연수",
-      dateRange: "2026 여름",
+      dateRange: "2026.07 - 2026.08",
       bullets: [
         "AI Diffusion 모델 현지 수업 수강",
       ],
