@@ -10,28 +10,22 @@ export const siteConfig = {
   },
   aboutMe:
     "충남대 컴퓨터융합학부 전공이며 아주대 사이버보안을 부전공하는 3학년입니다. 공격을 막는 서비스를 만들다 그 너머의 악성 코드가 궁금해져, 지금은 PLAS 연구실에서 리버스 엔지니어링을 공부하고 있습니다.",
-  skills: ["Python, Java, C, Docker"],
+  skills: ["Python", "Java", "C", "Docker"],
   projects: [
     {
       name: "LinkGuard",
       description:
         "공공기관이 폐기한 도메인이 다시 팔려 옛 링크가 도박·피싱 사이트로 넘어가는 것을 탐지하고 차단하는 시스템",
       link: "https://youtu.be/--tPCDbNEpE",
-      skills: ["Python, FastAPI, PostgreSQL, Docker Compose, GitHub Actions, Semgrep, Bandit"],
+      skills: ["Python", "FastAPI", "PostgreSQL", "Docker Compose", "GitHub Actions", "Semgrep", "Bandit"],
     },
     {
-      name: "Chrome Extension Mastery: Build Full-Stack Extensions with React & Node.js",
+      name: "KoraReguard: Defending Korean Text-to-Image Safety Filters",
       description:
-        "Master the art of building production-ready, full-stack Chrome Extensions using modern web technologies and best practices",
-      link: "https://fullstackextensions.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "한국어 T2I 안전 필터가 희귀 표현을 놓치는 원인을 분석한 ICCE-Asia 논문의 공동 저자로, 방어 파트를 맡았습니다. 의미 정규화로 희귀 표현 구간의 차단 실패를 27.8~32.0%p 줄였습니다. 청크 분할은 통과 기준을 미리 등록해 검증했고, 실패 원인이 신호 부족이 아니라 집계 방식에 있음을 밝혔습니다.",
+      skills: ["Python", "PyTorch", "Hugging Face Transformers"],
     },
     {
-      name: "ExtensionKit",
-      description:
-        "Kit to jump-start your Chrome extension projects with a variety of battle-tested starter templates & examples",
-      link: "https://extensionkit.io/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
     },
   ],
   experience: [
