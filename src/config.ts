@@ -9,7 +9,7 @@ export const siteConfig = {
     github: "https://github.com/hyeon5702",
   },
   aboutMe:
-    "충남대 컴퓨터융합학부 전공이며 아주대 사이버보안을 부전공하는 3학년입니다. 공격을 막는 서비스를 만들다 그 너머의 악성 코드가 궁금해져, 지금은 PLAS 연구실에서 리버스 엔지니어링을 공부하고 있습니다.",
+    "충남대 컴퓨터융합학부 전공이며 사이버보안을 부전공하는 3학년입니다. 공격을 막는 서비스를 만들다 그 너머의 악성 코드가 궁금해져, 지금은 PLAS 연구실에서 리버스 엔지니어링을 공부하고 있습니다.",
   skills: ["Python", "Java", "C", "x86-64 Assembly", "GDB", "Docker"],
   projects: [
     {
