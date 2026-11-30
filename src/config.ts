@@ -43,7 +43,6 @@ export const siteConfig = {
       dateRange: "2026 여름",
       bullets: [
         "AI Diffusion 모델 현지 수업 수강",
-        "팀 프로젝트로 ICCE-Asia 2026 포스터 논문 작성, 방어(Defense) 파트 담당 (커밋 30개)",
       ],
     },
     {
