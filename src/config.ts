@@ -28,56 +28,50 @@ export const siteConfig = {
   ],
   experience: [
     {
-      company: "Tech Company",
-      title: "Senior Software Engineer",
-      dateRange: "Jan 2022 - Present",
+      company: "충남대학교 프로그래밍언어 연구실 (PLAS)",
+      title: "학부연구생",
+      dateRange: "2026.09 - 현재",
       bullets: [
-        "Led development of microservices architecture serving 1M+ users",
-        "Reduced API response times by 40% through optimization",
-        "Mentored team of 5 junior developers",
+        "『Mastering Reverse Engineering』 스터디로 바이너리 분석과 리버스 엔지니어링 기초 학습",
+        "학습한 내용을 정리해 연구실 세미나에서 발표",
       ],
     },
     {
-      company: "Startup Inc",
-      title: "Full Stack Developer",
-      dateRange: "Jun 2020 - Dec 2021",
+      company: "University of Illinois Urbana-Champaign (충남대 글로벌인재프로그램)",
+      title: "해외 연수",
+      dateRange: "2026 여름",
       bullets: [
-        "Built and launched MVP product from scratch using React and Node.js",
-        "Implemented CI/CD pipeline reducing deployment time by 60%",
-        "Collaborated with product team to define technical requirements",
-      ],
-    },
-    {
-      company: "Digital Agency",
-      title: "Frontend Developer",
-      dateRange: "Aug 2018 - May 2020",
-      bullets: [
-        "Developed responsive web applications for 20+ clients",
-        "Improved site performance scores by 35% on average",
-        "Introduced modern JavaScript frameworks to legacy codebases",
+        "AI Diffusion 모델 현지 수업 수강",
+        "팀 프로젝트로 ICCE-Asia 2026 포스터 논문 작성, 방어(Defense) 파트 담당 (커밋 30개)",
       ],
     },
   ],
   education: [
     {
-      school: "University Name",
-      degree: "Bachelor of Science in Computer Science",
-      dateRange: "2014 - 2018",
-      achievements: [
-        "Graduated Magna Cum Laude with 3.8 GPA",
-        "Dean's List all semesters",
-        "President of Computer Science Club",
+      school: "충남대학교",
+      degree: "컴퓨터인공지능학부 (사이버보안 부전공)",
+      dateRange: "2022.03 - 2028.02 (졸업 예정)",
+      achievements: ["GPA 3.88 / 4.5"],
+    },
+  ],
+  honors: [
+    {
+      category: "Publications",
+      items: [
+        "A Survey on Evaluation Methods for Voice Phishing Detection — WISA 2026 Poster, 제1저자",
+        "Beyond Truncation: Filter–Generator Token Mismatch in Korean T2I Safety Pipelines — IEEE/IEIE ICCE-Asia 2026 Poster, 방어 파트 담당",
       ],
     },
     {
-      school: "Online Platform",
-      degree: "Full Stack Development Certificate",
-      dateRange: "2019",
-      achievements: [
-        "Completed 500+ hours of coursework",
-        "Built 10+ portfolio projects",
-        "Specialized in React and Node.js",
+      category: "Awards",
+      items: [
+        "2026 CO-SHOW 개발보안 경진대회 우수상 (한국정보보호학회 회장상)",
+        "2026 ARGOS 지역사회 문제해결 해커톤 (SOGRA) 장려상",
       ],
+    },
+    {
+      category: "Certifications",
+      items: ["SQLD", "OPIc IM2"],
     },
   ],
 };
