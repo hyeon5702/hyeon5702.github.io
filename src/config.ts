@@ -1,7 +1,6 @@
 export const siteConfig = {
   name: "이현우",
   title: "컴퓨터융합학부 재학생",
-  tagline: "악성코드 분석 · 리버스 엔지니어링을 공부하는 보안 전공생",
   description: "이현우의 포트폴리오",
   accentColor: "#1d4ed8",
   social: {
