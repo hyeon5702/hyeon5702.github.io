@@ -10,7 +10,7 @@ export const siteConfig = {
   },
   aboutMe:
     "충남대 컴퓨터융합학부 전공이며 아주대 사이버보안을 부전공하는 3학년입니다. 공격을 막는 서비스를 만들다 그 너머의 악성 코드가 궁금해져, 지금은 PLAS 연구실에서 리버스 엔지니어링을 공부하고 있습니다.",
-  skills: ["Python", "Java", "C", "Docker"],
+  skills: ["Python", "Java", "C", "x86-64 Assembly", "GDB", "Docker"],
   projects: [
     {
       name: "LinkGuard",
@@ -46,6 +46,15 @@ export const siteConfig = {
         "팀 프로젝트로 ICCE-Asia 2026 포스터 논문 작성, 방어(Defense) 파트 담당 (커밋 30개)",
       ],
     },
+    {
+      company: "Arizona State University (충남대 CNU-ASU pwn.college 교류 프로그램)",
+      title: "해외 연수 · Winter Security Workshop",
+      dateRange: "2026.01",
+      bullets: [
+        "pwn.college Binary Exploitation: Intermediate 과정 수료",
+        "어셈블리·셸코드 작성, 바이너리 리버싱, 메모리 오염 취약점, ROP 실습 문제 풀이",
+      ],
+    },
   ],
   education: [
     {
@@ -72,7 +81,7 @@ export const siteConfig = {
     },
     {
       category: "Certifications",
-      items: ["SQLD", "OPIc IM2"],
+      items: ["pwn.college Binary Exploitation: Intermediate (ASU, 2026.01)", "SQLD", "OPIc IM2"],
     },
   ],
 };
